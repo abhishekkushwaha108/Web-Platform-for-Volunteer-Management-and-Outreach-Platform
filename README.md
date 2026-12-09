@@ -155,7 +155,9 @@ Configure the database connection, service ports, Eureka Server, and API Gateway
 
 ## Author
 
-**Abhishek Kushwaha**
+## Team
+
+**Abhishek Kushwaha** (Frontend – `React`) | Infosys Springboard 6.0
 
 GitHub: [abhishekkushwaha108](https://github.com/abhishekkushwaha108)
 
